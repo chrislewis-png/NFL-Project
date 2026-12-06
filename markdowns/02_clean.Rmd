@@ -12,12 +12,154 @@ knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 
 ## Read the raw data
 
-Read from `../data/raw/`.
+```{r}
+library(tidyverse)
+library(janitor)
+
+
+standings_raw <- read_csv(
+  "../data/raw/nfl_official/nfl_standings_2021_2025.csv"
+)
+```
+
+```{r}
+passing_raw <- read_csv(
+  "../data/raw/football_database/footballdb_passing.csv"
+)
+```
+
+```{r}
+packers_lineups <- read_csv(
+  "../data/processed/packers_lineups_2021_2025.csv"
+)
+```
+
+## Team Name Standardization
+
+```{r}
+# Standard NFL team names
+nfl_teams <- c(
+  "Arizona Cardinals",
+  "Atlanta Falcons",
+  "Baltimore Ravens",
+  "Buffalo Bills",
+  "Carolina Panthers",
+  "Chicago Bears",
+  "Cincinnati Bengals",
+  "Cleveland Browns",
+  "Dallas Cowboys",
+  "Denver Broncos",
+  "Detroit Lions",
+  "Green Bay Packers",
+  "Houston Texans",
+  "Indianapolis Colts",
+  "Jacksonville Jaguars",
+  "Kansas City Chiefs",
+  "Las Vegas Raiders",
+  "Los Angeles Chargers",
+  "Los Angeles Rams",
+  "Miami Dolphins",
+  "Minnesota Vikings",
+  "New England Patriots",
+  "New Orleans Saints",
+  "New York Giants",
+  "New York Jets",
+  "Philadelphia Eagles",
+  "Pittsburgh Steelers",
+  "San Francisco 49ers",
+  "Seattle Seahawks",
+  "Tampa Bay Buccaneers",
+  "Tennessee Titans",
+  "Washington Commanders"
+)
+
+# Standardize scraped team names
+normalize_team <- function(x) {
+
+  x <- str_squish(x)
+
+  # Handle historical Washington team name
+  washington <- str_detect(
+    x,
+    regex("Washington.*(Football Team|Commanders)", ignore_case = TRUE)
+  )
+
+  # Match standard NFL team names
+  matched <- str_extract(
+    x,
+    regex(str_c(nfl_teams, collapse = "|"), ignore_case = TRUE)
+  )
+
+  # Apply standardized team names
+  matched[washington] <- "Washington Commanders"
+
+  matched
+}
+```
+
 
 ## Clean each source
 
-Types, formats, missing values, duplicates.
+```{r}
+standings_clean <- standings_raw %>%
+  clean_names() %>%
+  rename(team = nfl_team) %>%
+  mutate(
+    team = normalize_team(team),
+    season = as.integer(season),
+    across(c(w, l, t, pf, pa), as.numeric)
+  ) %>%
+  select(
+    team, season, w, l, t, pct, pf, pa
+  ) %>%
+  distinct(team, season, .keep_all = TRUE)
+```
 
+```{r}
+passing_clean <- passing_raw %>%
+  clean_names() %>%
+  mutate(
+    team = normalize_team(team),
+    season = as.integer(season),
+    across(
+      c(gms, att, cmp, yds, td, int, sack, loss, net_yds, yds_g),
+      as.numeric
+    )
+  ) %>%
+  distinct(team, season, .keep_all = TRUE)
+```
+
+```{r}
+packers_lineups_clean <- packers_lineups %>%
+  mutate(
+    season = as.integer(season),
+    across(
+      c(LT, LG, C, RG, RT),
+      ~ str_squish(as.character(.x))
+    )
+  ) %>%
+  distinct(season, .keep_all = TRUE)
+```
 ## Save the cleaned data
 
-Write to `../data/processed/`.
+```{r}
+write_csv(
+  standings_clean,
+  "../data/processed/standings_clean.csv"
+)
+```
+
+```{r}
+write_csv(
+  passing_clean,
+  "../data/processed/passing_clean.csv"
+)
+```
+
+```{r}
+write_csv(
+  packers_lineups_clean,
+  "../data/processed/packers_lineups_clean.csv"
+)
+```
+

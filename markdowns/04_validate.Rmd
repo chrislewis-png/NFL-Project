@@ -10,12 +10,108 @@ output:
 knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 ```
 
+```{r}
+library(tidyverse)
+
+nfl_master <- read_csv("../data/processed/nfl_master_2021_2025.csv")
+```
+
 ## Validation rules
+
+Rule	| Expected result	| Why it matters
+Total records	| 160	| 32 teams across 5 seasons
+Unique teams	| 32	| Every NFL team is represented
+Seasons	| 2021–2025	| All five seasons are included
+Duplicate records	| 0	|One record per team per season
+Missing key values | 0	| Important statistics must be available
+Invalid sack rates | 0	| Sack rate must be between 0 and 1
+Invalid winning percentages |	0	| Winning percentage must be between 0 and 1
+
+
 
 ## Validation table
 
-The rows that break each rule.
+
+
+
+```{r}
+validation_table <- tibble(
+  Rule = c(
+    "Total records",
+    "Unique teams",
+    "Seasons covered",
+    "Duplicate team-season records",
+    "Missing sacks",
+    "Missing passing attempts",
+    "Missing points",
+    "Missing wins",
+    "Invalid sack rates",
+    "Invalid winning percentages"
+  ),
+
+  Expected = c(
+    "160",
+    "32",
+    "2021–2025",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ),
+
+  Actual = c(
+    as.character(nrow(nfl_master)),
+    as.character(n_distinct(nfl_master$team)),
+    paste(range(nfl_master$season), collapse = "–"),
+    as.character(sum(duplicated(nfl_master[c("team", "season")]))),
+    as.character(sum(is.na(nfl_master$sack))),
+    as.character(sum(is.na(nfl_master$att))),
+    as.character(sum(is.na(nfl_master$pf))),
+    as.character(sum(is.na(nfl_master$w))),
+    as.character(sum(nfl_master$sack_rate < 0 | nfl_master$sack_rate > 1, na.rm = TRUE)),
+    as.character(sum(nfl_master$pct < 0 | nfl_master$pct > 1, na.rm = TRUE))
+  )
+)
+
+validation_table
+```
+
+No rules are broken within the dataset
 
 ## Descriptive summaries
 
-Summary statistics, data quality checks, and exploratory charts.
+
+```{r}
+nfl_master %>%
+  summarise(
+    Average_Wins = mean(w, na.rm = TRUE),
+    Average_Points = mean(points_per_game, na.rm = TRUE),
+    Average_Passing_Yards = mean(passing_yards_per_game, na.rm = TRUE),
+    Average_Sacks = mean(sack, na.rm = TRUE),
+    Average_Sack_Rate = mean(sack_rate, na.rm = TRUE)
+  )
+
+nfl_master %>%
+  group_by(season) %>%
+  summarise(
+    Avg_Wins = mean(w, na.rm = TRUE),
+    Avg_Points_Per_Game = mean(points_per_game, na.rm = TRUE),
+    Avg_Passing_Yards_Per_Game = mean(passing_yards_per_game, na.rm = TRUE),
+    Avg_Sack_Rate = mean(sack_rate, na.rm = TRUE)
+  )
+```
+
+```{r}
+ggplot(nfl_master, aes(x = sack_rate, y = pct)) +
+  geom_point(alpha = 0.6) +
+  geom_smooth(method = "lm", se = FALSE) +
+  labs(
+    title = "Sack Rate vs. NFL Winning Percentage",
+    x = "Sack Rate",
+    y = "Winning Percentage"
+  ) +
+  theme_minimal()
+```

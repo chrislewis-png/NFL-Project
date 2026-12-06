@@ -12,14 +12,89 @@ knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 
 ## Keys
 
-Which columns link the sources, and how you made them match.
+The NFL standings and Football Database passing statistics were connected using two common variables: team and season. Each dataset contains one observation for every NFL team in each season from 2021 through 2025.
+
+Before merging, team names were standardized across both datasets(Washington football team -> Washington Commanders) to ensure consistent matching. The season variable was also converted to an integer in both datasets.
+
+The combination of team and season serves as the primary key because each observation represents one team's performance during one NFL season.
+
 
 ## Join
 
+## Join
+
+The cleaned NFL standings and passing statistics were combined using a left join on team and season.
+
+The NFL standings dataset was used as the primary dataset, preserving all 160 team-season observations. Passing statistics were added to each corresponding team and season.
+
+Additional performance variables were calculated after the merge, including sack rate, sacks per game, passing yards per game, and points per game.
+
+```{r}
+nfl_master <- standings_clean %>%
+  left_join(
+    passing_clean %>%
+      select(
+        team, season, gms, att, cmp, yds,
+        td, int, sack, loss, net_yds, yds_g
+      ),
+    by = c("team", "season")
+  ) %>%
+  mutate(
+    sack_rate = sack / (att + sack),
+    sacks_per_game = sack / gms,
+    passing_yards_per_game = yds / gms,
+    points_per_game = pf / gms
+  )
+
+view(nfl_master)
+```
+
 ## Check the join
 
-Rows before and after each join, and the rows that did not match.
+```{r}
+# Compare rows before and after merging
+cat("Standings rows:", nrow(standings_clean), "\n")
+cat("Passing rows:", nrow(passing_clean), "\n")
+cat("Merged rows:", nrow(nfl_master), "\n")
+
+# Identify standings records without matching passing statistics
+unmatched_standings <- standings_clean %>%
+  anti_join(
+    passing_clean,
+    by = c("team", "season")
+  )
+
+# Identify passing records without matching standings
+unmatched_passing <- passing_clean %>%
+  anti_join(
+    standings_clean,
+    by = c("team", "season")
+  )
+
+# Display unmatched records
+unmatched_standings
+unmatched_passing
+
+# Check for duplicate team-season combinations
+nfl_master %>%
+  count(team, season) %>%
+  filter(n > 1)
+
+# Check missing values in important variables
+nfl_master %>%
+  summarise(
+    missing_sacks = sum(is.na(sack)),
+    missing_attempts = sum(is.na(att)),
+    missing_points = sum(is.na(pf)),
+    missing_wins = sum(is.na(w))
+  )
+```
 
 ## Save the final dataset
 
-Write to `../data/processed/`.
+```{r}
+write_csv(
+  nfl_master,
+  "../data/processed/nfl_master_2021_2025.csv"
+)
+```

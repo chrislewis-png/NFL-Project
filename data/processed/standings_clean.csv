@@ -1,0 +1,161 @@
+team,season,w,l,t,pct,pf,pa
+Detroit Lions,2021,3,13,1,0.206,325,467
+Jacksonville Jaguars,2021,3,14,0,0.176,253,457
+Houston Texans,2021,4,13,0,0.235,280,452
+New York Giants,2021,4,13,0,0.235,258,416
+New York Jets,2021,4,13,0,0.235,310,504
+Carolina Panthers,2021,5,12,0,0.294,304,404
+Chicago Bears,2021,6,11,0,0.353,311,407
+Atlanta Falcons,2021,7,10,0,0.412,313,459
+Denver Broncos,2021,7,10,0,0.412,335,322
+Seattle Seahawks,2021,7,10,0,0.412,395,366
+Washington Commanders,2021,7,10,0,0.412,335,434
+Baltimore Ravens,2021,8,9,0,0.471,387,392
+Cleveland Browns,2021,8,9,0,0.471,349,371
+Minnesota Vikings,2021,8,9,0,0.471,425,426
+Indianapolis Colts,2021,9,8,0,0.529,451,365
+Los Angeles Chargers,2021,9,8,0,0.529,474,459
+Miami Dolphins,2021,9,8,0,0.529,341,373
+New Orleans Saints,2021,9,8,0,0.529,364,335
+Philadelphia Eagles,2021,9,8,0,0.529,444,385
+Pittsburgh Steelers,2021,9,7,1,0.559,343,398
+Cincinnati Bengals,2021,10,7,0,0.588,460,376
+Las Vegas Raiders,2021,10,7,0,0.588,374,439
+New England Patriots,2021,10,7,0,0.588,462,303
+San Francisco 49ers,2021,10,7,0,0.588,427,365
+Arizona Cardinals,2021,11,6,0,0.647,449,366
+Buffalo Bills,2021,11,6,0,0.647,483,289
+Dallas Cowboys,2021,12,5,0,0.706,530,358
+Kansas City Chiefs,2021,12,5,0,0.706,480,364
+Los Angeles Rams,2021,12,5,0,0.706,460,372
+Tennessee Titans,2021,12,5,0,0.706,419,354
+Green Bay Packers,2021,13,4,0,0.765,450,371
+Tampa Bay Buccaneers,2021,13,4,0,0.765,511,353
+Chicago Bears,2022,3,14,0,0.176,326,463
+Houston Texans,2022,3,13,1,0.206,289,420
+Arizona Cardinals,2022,4,13,0,0.235,340,449
+Indianapolis Colts,2022,4,12,1,0.265,289,427
+Denver Broncos,2022,5,12,0,0.294,287,359
+Los Angeles Rams,2022,5,12,0,0.294,307,384
+Las Vegas Raiders,2022,6,11,0,0.353,395,418
+Atlanta Falcons,2022,7,10,0,0.412,365,386
+Carolina Panthers,2022,7,10,0,0.412,347,374
+Cleveland Browns,2022,7,10,0,0.412,361,381
+New Orleans Saints,2022,7,10,0,0.412,330,345
+New York Jets,2022,7,10,0,0.412,296,316
+Tennessee Titans,2022,7,10,0,0.412,298,359
+Green Bay Packers,2022,8,9,0,0.471,370,371
+New England Patriots,2022,8,9,0,0.471,364,347
+Tampa Bay Buccaneers,2022,8,9,0,0.471,313,358
+Washington Commanders,2022,8,8,1,0.5,321,343
+Detroit Lions,2022,9,8,0,0.529,453,427
+Jacksonville Jaguars,2022,9,8,0,0.529,404,350
+Miami Dolphins,2022,9,8,0,0.529,397,399
+New York Giants,2022,9,7,1,0.559,365,371
+Pittsburgh Steelers,2022,9,8,0,0.529,308,346
+Seattle Seahawks,2022,9,8,0,0.529,407,401
+Baltimore Ravens,2022,10,7,0,0.588,350,315
+Los Angeles Chargers,2022,10,7,0,0.588,391,384
+Cincinnati Bengals,2022,12,4,0,0.75,418,322
+Dallas Cowboys,2022,12,5,0,0.706,467,342
+Buffalo Bills,2022,13,3,0,0.813,455,286
+Minnesota Vikings,2022,13,4,0,0.765,424,427
+San Francisco 49ers,2022,13,4,0,0.765,450,277
+Kansas City Chiefs,2022,14,3,0,0.824,496,369
+Philadelphia Eagles,2022,14,3,0,0.824,477,344
+Carolina Panthers,2023,2,15,0,0.118,236,416
+Arizona Cardinals,2023,4,13,0,0.235,330,455
+New England Patriots,2023,4,13,0,0.235,236,366
+Washington Commanders,2023,4,13,0,0.235,329,518
+Los Angeles Chargers,2023,5,12,0,0.294,346,398
+New York Giants,2023,6,11,0,0.353,266,407
+Tennessee Titans,2023,6,11,0,0.353,305,367
+Atlanta Falcons,2023,7,10,0,0.412,321,373
+Chicago Bears,2023,7,10,0,0.412,360,379
+Minnesota Vikings,2023,7,10,0,0.412,344,362
+New York Jets,2023,7,10,0,0.412,268,355
+Denver Broncos,2023,8,9,0,0.471,357,413
+Las Vegas Raiders,2023,8,9,0,0.471,332,331
+Cincinnati Bengals,2023,9,8,0,0.529,366,384
+Green Bay Packers,2023,9,8,0,0.529,383,350
+Indianapolis Colts,2023,9,8,0,0.529,396,415
+Jacksonville Jaguars,2023,9,8,0,0.529,377,371
+New Orleans Saints,2023,9,8,0,0.529,402,327
+Seattle Seahawks,2023,9,8,0,0.529,364,402
+Tampa Bay Buccaneers,2023,9,8,0,0.529,348,325
+Houston Texans,2023,10,7,0,0.588,377,353
+Los Angeles Rams,2023,10,7,0,0.588,404,377
+Pittsburgh Steelers,2023,10,7,0,0.588,304,324
+Buffalo Bills,2023,11,6,0,0.647,451,311
+Cleveland Browns,2023,11,6,0,0.647,396,362
+Kansas City Chiefs,2023,11,6,0,0.647,371,294
+Miami Dolphins,2023,11,6,0,0.647,496,391
+Philadelphia Eagles,2023,11,6,0,0.647,433,428
+Dallas Cowboys,2023,12,5,0,0.706,509,315
+Detroit Lions,2023,12,5,0,0.706,461,395
+San Francisco 49ers,2023,12,5,0,0.706,491,298
+Baltimore Ravens,2023,13,4,0,0.765,483,280
+Cleveland Browns,2024,3,14,0,0.176,258,435
+New York Giants,2024,3,14,0,0.176,273,415
+Tennessee Titans,2024,3,14,0,0.176,311,460
+Jacksonville Jaguars,2024,4,13,0,0.235,320,435
+Las Vegas Raiders,2024,4,13,0,0.235,309,434
+New England Patriots,2024,4,13,0,0.235,289,417
+Carolina Panthers,2024,5,12,0,0.294,341,534
+Chicago Bears,2024,5,12,0,0.294,310,370
+New Orleans Saints,2024,5,12,0,0.294,338,398
+New York Jets,2024,5,12,0,0.294,338,404
+San Francisco 49ers,2024,6,11,0,0.353,389,436
+Dallas Cowboys,2024,7,10,0,0.412,350,468
+Arizona Cardinals,2024,8,9,0,0.471,400,379
+Atlanta Falcons,2024,8,9,0,0.471,389,423
+Indianapolis Colts,2024,8,9,0,0.471,377,427
+Miami Dolphins,2024,8,9,0,0.471,345,364
+Cincinnati Bengals,2024,9,8,0,0.529,472,434
+Denver Broncos,2024,10,7,0,0.588,425,311
+Houston Texans,2024,10,7,0,0.588,372,372
+Los Angeles Rams,2024,10,7,0,0.588,367,386
+Pittsburgh Steelers,2024,10,7,0,0.588,380,347
+Seattle Seahawks,2024,10,7,0,0.588,375,368
+Tampa Bay Buccaneers,2024,10,7,0,0.588,502,385
+Green Bay Packers,2024,11,6,0,0.647,460,338
+Los Angeles Chargers,2024,11,6,0,0.647,402,301
+Baltimore Ravens,2024,12,5,0,0.706,518,361
+Washington Commanders,2024,12,5,0,0.706,485,391
+Buffalo Bills,2024,13,4,0,0.765,525,368
+Minnesota Vikings,2024,14,3,0,0.824,432,332
+Philadelphia Eagles,2024,14,3,0,0.824,463,303
+Detroit Lions,2024,15,2,0,0.882,564,342
+Kansas City Chiefs,2024,15,2,0,0.882,385,326
+Arizona Cardinals,2025,3,14,0,0.176,355,488
+Las Vegas Raiders,2025,3,14,0,0.176,241,432
+New York Jets,2025,3,14,0,0.176,300,503
+Tennessee Titans,2025,3,14,0,0.176,284,478
+New York Giants,2025,4,13,0,0.235,381,439
+Cleveland Browns,2025,5,12,0,0.294,279,379
+Washington Commanders,2025,5,12,0,0.294,356,451
+Cincinnati Bengals,2025,6,11,0,0.353,414,492
+Kansas City Chiefs,2025,6,11,0,0.353,362,328
+New Orleans Saints,2025,6,11,0,0.353,306,383
+Dallas Cowboys,2025,7,9,1,0.441,471,511
+Miami Dolphins,2025,7,10,0,0.412,347,424
+Atlanta Falcons,2025,8,9,0,0.471,353,401
+Baltimore Ravens,2025,8,9,0,0.471,424,398
+Carolina Panthers,2025,8,9,0,0.471,311,380
+Indianapolis Colts,2025,8,9,0,0.471,466,412
+Tampa Bay Buccaneers,2025,8,9,0,0.471,380,411
+Detroit Lions,2025,9,8,0,0.529,481,413
+Green Bay Packers,2025,9,7,1,0.559,391,360
+Minnesota Vikings,2025,9,8,0,0.529,344,333
+Pittsburgh Steelers,2025,10,7,0,0.588,397,387
+Chicago Bears,2025,11,6,0,0.647,441,415
+Los Angeles Chargers,2025,11,6,0,0.647,368,340
+Philadelphia Eagles,2025,11,6,0,0.647,379,325
+Buffalo Bills,2025,12,5,0,0.706,481,365
+Houston Texans,2025,12,5,0,0.706,404,295
+Los Angeles Rams,2025,12,5,0,0.706,518,346
+San Francisco 49ers,2025,12,5,0,0.706,437,371
+Jacksonville Jaguars,2025,13,4,0,0.765,474,336
+Denver Broncos,2025,14,3,0,0.824,401,311
+New England Patriots,2025,14,3,0,0.824,490,320
+Seattle Seahawks,2025,14,3,0,0.824,483,292
