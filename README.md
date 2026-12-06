@@ -107,12 +107,13 @@ The observations that break an expected rule (impossible values, duplicates, inv
 codes, failed joins). Produced in `markdowns/04_validate.Rmd`.
 
 | Rule | Rows that break it | What we did |
-|One record per team per season |0|Confirmed unique team-season combinations|
-|All 32 NFL teams represented|0|Confirmed complete team coverage|
-|All five seasons (2021–2025) represented|0|Confirmed season coverage|
-|Missing sacks, passing attempts, points, or wins|0|Confirmed no missing values in key variables|
-|Invalid sack rates or winning percentages| 0 |Checked that values fall between 0 and 1 |
-|Unmatched team-season records between standings and passing statistics|  0 | Standardized team names and rechecked merge keys|
+|---|---|---|
+| `One record per team per season` | 0 | Confirmed unique team-season combinations |
+| `All 32 NFL teams represented` | 0 | Confirmed complete team coverage |
+| `All five seasons (2021–2025) represented` | 0 | Confirmed season coverage |
+| `Missing sacks, passing attempts, points, or wins` | 0 | Confirmed no missing values in key variables |
+| `Invalid sack rates or winning percentages` | 0 | Checked that values fall between 0 and 1 |
+| `Unmatched team-season records between standings and passing statistics` |  0 | Standardized team names and rechecked merge keys |
 
 ## Limitations
 
