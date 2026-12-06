@@ -10,17 +10,25 @@ output:
 knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
 ```
 
-## Source 1: [name] ([web scraping / API / LLM extraction])
+library(tidyverse)
+library(rvest)
+library(httr)
+library(janitor)
+library(pdftools)
+library(stringr)
 
-What one row is: [ ]
 
-## Source 2: [name]
+## Source 1: ESPN (web scraping)
 
-What one row is: [ ]
+What one row is: [1 game ]
 
-## Source 3: [name]
+## Source 2: NFL Record Book (LLM Extraction)
 
-What one row is: [ ]
+What one row is: [1 change (Trade, New record, Release)]
+
+## Source 3: Football Database (web scraping)
+
+What one row is: [1 teams specific season ]
 
 ## Save the raw data
 
