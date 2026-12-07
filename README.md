@@ -1,21 +1,21 @@
-# [Project Title]
+# Offensive lines in the nfl and their effect on team performance
 
-ISA 401 Final Project, Fall 2026, Team [number], Section [A or B]
+ISA 401 Final Project, Fall 2026, Chris Lewis, Section A
 
 
 ## Submission
 
 | Item | Link |
 |---|---|
-| Dashboard (Tableau Public or Power BI) | [link] |
-| Recorded technical presentation (YouTube, unlisted) | [link] |
-| This repository | [link] |
+| Dashboard (Tableau Public or Power BI) | [https://public.tableau.com:9443/views/NFLOffensiveLineDashboard/Story1?:language=en-US&:sid=&:redirect=auth&publish=yes&showOnboarding=true&:display_count=n&:origin=viz_share_link] |
+| Recorded technical presentation (YouTube, unlisted) | [https://youtu.be/Hpgo-sbJkCI] |
+| This repository | [https://github.com/chrislewis-png/NFL-Project/edit/main/README.md] |
 
 ## Team
 
 | Member | What I built | Portfolio project entry |
 |---|---|---|
-| [Chris Lewis] | [Acquisition, Cleaning, Merge, and Validation. Along with technical presentation and dashboard] | [https://chrislewis-png.github.io/portfolio/] |
+| Chris Lewis | Acquisition, Cleaning, Merge, and Validation. Along with technical presentation and dashboard | [https://chrislewis-png.github.io/portfolio/] |
 
 
 Each member adds this project to their own portfolio site, in their own words, with a link
