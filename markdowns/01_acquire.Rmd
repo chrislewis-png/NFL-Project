@@ -20,9 +20,11 @@ library(stringr)
 
 ## Source 1: ESPN (web scraping)
 
+
 What one row is: [1 game ]
 
 ## Source 2: NFL Record Book (LLM Extraction)
+
 
 What one row is: [1 change (Trade, New record, Release)]
 
@@ -32,4 +34,19 @@ What one row is: [1 teams specific season ]
 
 ## Save the raw data
 
-Write each source to `../data/raw/`.
+```{r}
+write_csv(
+  packers_all_seasons,
+  "data/raw/espn/packers_schedule_2021_2025.csv"
+)
+
+write_csv(
+  footballdb_data,
+  "data/raw/football_database/footballdb_passing.csv"
+)
+
+write_csv(
+  nfl_standings,
+  "data/raw/nfl_official/nfl_standings_2021_2025.csv"
+)
+```

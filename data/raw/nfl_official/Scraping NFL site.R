@@ -10,6 +10,7 @@ library(httr)
 library(janitor)
 library(pdftools)
 library(stringr)
+library(jsonlite)
 
 # Seasons to collect
 seasons <- 2021:2025

@@ -14,6 +14,7 @@ library(httr)
 library(janitor)
 library(pdftools)
 library(stringr)
+library(jsonlite)
 
 
 
