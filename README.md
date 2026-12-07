@@ -55,7 +55,7 @@ Raw files go in `data/raw/`; the cleaned and merged files go in `data/processed/
 
 1. R version: [4.x.x]. Packages: [list them, or point to the setup chunk that installs them].
 2. API keys: None needed
-3. Knit the four files in `markdowns/` in order, 01 to 04.
+3. Knit the four files in `markdowns/` in order, 01 to 04. Also run the code in each source folder.
 
 ## The Final Dataset
 
