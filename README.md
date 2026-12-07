@@ -9,7 +9,7 @@ ISA 401 Final Project, Fall 2026, Chris Lewis, Section A
 |---|---|
 | Dashboard (Tableau Public or Power BI) | [https://public.tableau.com:9443/views/NFLOffensiveLineDashboard/Story1?:language=en-US&:sid=&:redirect=auth&publish=yes&showOnboarding=true&:display_count=n&:origin=viz_share_link] |
 | Recorded technical presentation (YouTube, unlisted) | [https://youtu.be/Hpgo-sbJkCI] |
-| This repository | [https://github.com/chrislewis-png/NFL-Project/edit/main/README.md] |
+| This repository | https://github.com/chrislewis-png/NFL-Project |
 
 ## Team
 
